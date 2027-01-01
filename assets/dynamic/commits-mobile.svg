@@ -1,27 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="297" viewBox="0 0 400 297" role="img" aria-labelledby="t"><title id="t">PUBLIC INDEXED COMMITS: 462, 2025-04 to 2026-11</title><rect width="100%" height="100%" fill="black"/><g font-family="Arial,Helvetica,sans-serif" fill="#e0dcd7">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="297" viewBox="0 0 400 297" role="img" aria-labelledby="t"><title id="t">PUBLIC INDEXED COMMITS: 576, 2025-04 to 2026-12</title><rect width="100%" height="100%" fill="black"/><g font-family="Arial,Helvetica,sans-serif" fill="#e0dcd7">
 <text x="18" y="34" text-anchor="start" fill="#ff574a" font-size="16" font-weight="700">PUBLIC INDEXED COMMITS</text>
-<text x="18" y="95" text-anchor="start" fill="#e0dcd7" font-size="56" font-weight="700">462</text>
+<text x="18" y="95" text-anchor="start" fill="#e0dcd7" font-size="56" font-weight="700">576</text>
 <text x="18" y="124" text-anchor="start" fill="#e0dcd7" font-size="18" font-weight="400">public default-branch commits</text>
-<rect x="18.00" y="214.48" width="12.74" height="2.52" fill="#e0dcd7"><title>2025-04: 10</title></rect>
-<rect x="36.20" y="216.00" width="12.74" height="1.00" fill="#555"><title>2025-05: 0</title></rect>
-<rect x="54.40" y="215.24" width="12.74" height="1.76" fill="#e0dcd7"><title>2025-06: 7</title></rect>
-<rect x="72.60" y="216.00" width="12.74" height="1.00" fill="#555"><title>2025-07: 0</title></rect>
-<rect x="90.80" y="215.24" width="12.74" height="1.76" fill="#e0dcd7"><title>2025-08: 7</title></rect>
-<rect x="109.00" y="210.45" width="12.74" height="6.55" fill="#e0dcd7"><title>2025-09: 26</title></rect>
-<rect x="127.20" y="212.21" width="12.74" height="4.79" fill="#e0dcd7"><title>2025-10: 19</title></rect>
-<rect x="145.40" y="216.00" width="12.74" height="1.00" fill="#555"><title>2025-11: 0</title></rect>
-<rect x="163.60" y="216.00" width="12.74" height="1.00" fill="#555"><title>2025-12: 0</title></rect>
-<rect x="181.80" y="216.00" width="12.74" height="1.00" fill="#555"><title>2026-01: 0</title></rect>
-<rect x="200.00" y="216.00" width="12.74" height="1.00" fill="#555"><title>2026-02: 0</title></rect>
-<rect x="218.20" y="216.00" width="12.74" height="1.00" fill="#555"><title>2026-03: 0</title></rect>
-<rect x="236.40" y="216.00" width="12.74" height="1.00" fill="#e0dcd7"><title>2026-04: 3</title></rect>
-<rect x="254.60" y="216.00" width="12.74" height="1.00" fill="#555"><title>2026-05: 0</title></rect>
-<rect x="272.80" y="216.00" width="12.74" height="1.00" fill="#555"><title>2026-06: 0</title></rect>
-<rect x="291.00" y="216.00" width="12.74" height="1.00" fill="#555"><title>2026-07: 0</title></rect>
-<rect x="309.20" y="216.00" width="12.74" height="1.00" fill="#555"><title>2026-08: 0</title></rect>
-<rect x="327.40" y="203.90" width="12.74" height="13.10" fill="#e0dcd7"><title>2026-09: 52</title></rect>
-<rect x="345.60" y="195.83" width="12.74" height="21.17" fill="#e0dcd7"><title>2026-10: 84</title></rect>
-<rect x="363.80" y="153.00" width="12.74" height="64.00" fill="#ff574a"><title>2026-11: 254</title></rect>
+<rect x="18.00" y="214.48" width="12.13" height="2.52" fill="#e0dcd7"><title>2025-04: 10</title></rect>
+<rect x="35.33" y="216.00" width="12.13" height="1.00" fill="#555"><title>2025-05: 0</title></rect>
+<rect x="52.67" y="215.24" width="12.13" height="1.76" fill="#e0dcd7"><title>2025-06: 7</title></rect>
+<rect x="70.00" y="216.00" width="12.13" height="1.00" fill="#555"><title>2025-07: 0</title></rect>
+<rect x="87.33" y="215.24" width="12.13" height="1.76" fill="#e0dcd7"><title>2025-08: 7</title></rect>
+<rect x="104.67" y="210.45" width="12.13" height="6.55" fill="#e0dcd7"><title>2025-09: 26</title></rect>
+<rect x="122.00" y="212.21" width="12.13" height="4.79" fill="#e0dcd7"><title>2025-10: 19</title></rect>
+<rect x="139.33" y="216.00" width="12.13" height="1.00" fill="#555"><title>2025-11: 0</title></rect>
+<rect x="156.67" y="216.00" width="12.13" height="1.00" fill="#555"><title>2025-12: 0</title></rect>
+<rect x="174.00" y="216.00" width="12.13" height="1.00" fill="#555"><title>2026-01: 0</title></rect>
+<rect x="191.33" y="216.00" width="12.13" height="1.00" fill="#555"><title>2026-02: 0</title></rect>
+<rect x="208.67" y="216.00" width="12.13" height="1.00" fill="#555"><title>2026-03: 0</title></rect>
+<rect x="226.00" y="216.00" width="12.13" height="1.00" fill="#e0dcd7"><title>2026-04: 3</title></rect>
+<rect x="243.33" y="216.00" width="12.13" height="1.00" fill="#555"><title>2026-05: 0</title></rect>
+<rect x="260.67" y="216.00" width="12.13" height="1.00" fill="#555"><title>2026-06: 0</title></rect>
+<rect x="278.00" y="216.00" width="12.13" height="1.00" fill="#555"><title>2026-07: 0</title></rect>
+<rect x="295.33" y="216.00" width="12.13" height="1.00" fill="#555"><title>2026-08: 0</title></rect>
+<rect x="312.67" y="203.90" width="12.13" height="13.10" fill="#e0dcd7"><title>2026-09: 52</title></rect>
+<rect x="330.00" y="195.83" width="12.13" height="21.17" fill="#e0dcd7"><title>2026-10: 84</title></rect>
+<rect x="347.33" y="153.00" width="12.13" height="64.00" fill="#e0dcd7"><title>2026-11: 254</title></rect>
+<rect x="364.67" y="188.28" width="12.13" height="28.72" fill="#ff574a"><title>2026-12: 114</title></rect>
 <text x="18" y="241" text-anchor="start" fill="#e0dcd7" font-size="14" font-weight="400">2025-04</text>
-<text x="382" y="241" text-anchor="end" fill="#e0dcd7" font-size="14" font-weight="400">2026-11</text>
+<text x="382" y="241" text-anchor="end" fill="#e0dcd7" font-size="14" font-weight="400">2026-12</text>
 <text x="18" y="277" text-anchor="start" fill="#b9b4ae" font-size="15" font-weight="400">Monthly totals · known automation excluded</text></g></svg>
